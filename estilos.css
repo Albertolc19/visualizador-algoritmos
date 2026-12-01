@@ -1,0 +1,107 @@
+body {
+    background-color: #f0f2f5;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    color: #333;
+}
+
+header {
+    background-color: #1e293b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 20px auto;
+}
+
+/* Apartados */
+section {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+#controles {
+    text-align: center;
+}
+
+select, input {
+    padding: 8px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#cantidad {
+    width: 60px;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+button:disabled {
+    background-color: grey;
+    cursor: not-allowed;
+}
+
+/* Contenedor de las barras */
+#barras {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 5px;
+    height: 300px;
+}
+
+/* Barras de los números */
+.barra {
+    background-color: #2563eb;
+    flex: 1;
+    color: white;
+    text-align: center;
+    font-size: 12px;
+}
+
+/* Colores durante la ordenación */
+.comparando {
+    background-color: orange;
+}
+
+.intercambiando {
+    background-color: red;
+}
+
+.ordenada {
+    background-color: green;
+}
+
+/* Estadísticas */
+#estadisticas {
+    text-align: center;
+}
+
+#estadisticas span {
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    color: grey;
+}

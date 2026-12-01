@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visualizador de Algoritmos</title>
+    <link rel="stylesheet" href="estilos.css">
+    <script src="algoritmos.js" defer></script>
+    <script src="main.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Visualizador de Algoritmos</h1>
+        <p>Visualiza y compara diferentes algoritmos de ordenación</p>
+    </header>
+
+    <main>
+
+        <section id="controles">
+
+            <label for="algoritmo">Algoritmo:</label>
+
+            <select id="algoritmo">
+                <option value="burbuja">Ordenación por burbuja</option>
+                <option value="seleccion">Ordenación por selección</option>
+                <option value="insercion">Ordenación por inserción</option>
+            </select>
+
+            <label for="cantidad">Cantidad de números:</label>
+            <input type="number" id="cantidad" min="5" max="30" value="10">
+
+            <button id="generar">Generar números</button>
+            <button id="ordenar">Ordenar</button>
+            
+            <label for="velocidad">Velocidad:</label>
+
+            <select id="velocidad">
+                <option value="250">Lenta</option>
+                <option value="100" selected>Normal</option>
+                <option value="25">Rápida</option>
+            </select>
+
+            <button id="reiniciar">Reiniciar</button>
+
+        </section>
+
+        <section id="visualizador">
+            <div id="barras"></div>
+        </section>
+
+        <section id="estadisticas">
+
+            <h2>Estadísticas</h2>
+
+            <p>Comparaciones: <span id="comparaciones">0</span></p>
+
+            <p>Intercambios: <span id="intercambios">0</span></p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Proyecto desarrollado por Alberto López Campo.</p>
+    </footer>
+
+</body>
+
+</html>
